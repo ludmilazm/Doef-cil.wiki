@@ -1,6 +1,6 @@
 # Doef-cil - Sistema de Doações
 
-![Logo Doef-cil](https://via.placeholder.com/250x100?text=Logo+Doef-cil)
+(![Logo DoeFácil](doefacil.png)
 
 ## 1. Introdução (Home)
 
