@@ -1,6 +1,6 @@
 # Doef-cil - Sistema de Doações
 
-![Logo DoeFácil](doefacil.png)
+![Logo DoeFácil](https://github.com/ludmilazm/Doef-cil/blob/main/doefacil.png?raw=true)
 
 ## 1. Introdução (Home)
 
