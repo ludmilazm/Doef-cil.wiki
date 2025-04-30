@@ -79,7 +79,7 @@ public class UsuarioFactory {
 ## 3. Princípios de Projeto
 
 ### Encapsulamento
-Cada classe encapsula seus dados e comportamentos. Nesse sentido, também é importante destacar que com o encapsulamento as classes tendem a ficarem mais acopladas, ou seja limitamos através do acoplamento o acesso a modificações perigosas dentro do código, por isso a utilização dos modificadores de acesso (privado, publico e protegido) são importantes para o bom funcionamento do código. Com isso, a classe abaixo retrata a utilização do encapsulamento ao declarar dois atributos ( nome e categoria) como privados, garantindo assim que qualquer parte do código externo faca alteração nesses campos.
+Cada classe encapsula seus dados e comportamentos. Nesse sentido, também é importante destacar que com o encapsulamento as classes tendem a ficarem mais acopladas, ou seja limitamos através do acoplamento o acesso a modificações perigosas dentro do código, por isso a utilização dos modificadores de acesso (privado, publico e protegido) são importantes para o bom funcionamento do código. Com isso, a classe abaixo retrata a utilização do encapsulamento ao declarar dois atributos ( nome e categoria) como privados, garantindo assim que qualquer parte do código externo faça alteração nesses campos.
 
 ```java
 public class Doacao {
