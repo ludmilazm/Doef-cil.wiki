@@ -79,7 +79,7 @@ public class UsuarioFactory {
 ## 3. Princípios de Projeto
 
 ### Encapsulamento
-Cada classe encapsula seus dados e comportamentos. Por exemplo:
+Cada classe encapsula seus dados e comportamentos. Nesse sentido, também é importante destacar que com o encapsulamento as classes tendem a ficarem mais acopladas, ou seja limitamos através do acoplamento o acesso a modificações perigosas dentro do código, por isso a utilização dos modificadores de acesso (privado, publico e protegido) são importantes para o bom funcionamento do código. Com isso, a classe abaixo retrata a utilização do encapsulamento ao declarar dois atributos ( nome e categoria) como privados, garantindo assim que qualquer parte do código externo faca alteração nesses campos.
 
 ```java
 public class Doacao {
@@ -92,7 +92,7 @@ public class Doacao {
 ```
 
 ### Aberto/Fechado (Open/Closed Principle)
-O sistema foi projetado para ser aberto para extensão e fechado para modificação. Isso significa que, sempre que for necessário adicionar uma nova funcionalidade (como um novo critério de ordenação), podemos estender o sistema sem precisar modificar as classes existentes.
+O sistema foi projetado para ser aberto para extensão e fechado para modificação. Isso significa que, sempre que for necessário adicionar uma nova funcionalidade (como um novo critério de ordenação), podemos estender o sistema sem precisar modificar as classes existentes. Nesse sentido, a principal vantagem de seguir este principio de projeto é a facilidade em adicionar novos requisitos a uma classe já existente sem a necessidade de modifica- lá, evitando assim possíveis bugs.
 
 ```java
 public interface OrdenacaoStrategy {
